@@ -31,7 +31,7 @@ if (!$alunoEncontrado) {
 </head>
 <body>
     <h2>Alterar Dados do Aluno</h2>
-    <form action="alterar.php" method="POST">
+    <form action="alt.php" method="POST">
         <div class="campo">
             <label>Matrícula:</label>
             <input type="text" name="matricula" value="<?= htmlspecialchars($alunoEncontrado[0]) ?>" readonly>
